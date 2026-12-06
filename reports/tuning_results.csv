@@ -1,0 +1,4 @@
+Configuration,MAE,RMSE,Settings
+1,55.14,87.77,"{'n_estimators': 100, 'learning_rate': 0.05, 'max_depth': 2}"
+2,76.9,116.9,"{'n_estimators': 200, 'learning_rate': 0.05, 'max_depth': 3}"
+3,71.38,109.27,"{'n_estimators': 300, 'learning_rate': 0.03, 'max_depth': 4}"

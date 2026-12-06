@@ -1,0 +1,4 @@
+Model,MAE,RMSE
+Same-hour-last-week,63.23,110.51
+Gradient Boosting,71.38,109.27
+SARIMA,76.98,113.13
